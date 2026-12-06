@@ -1,36 +1,25 @@
-# Hi, I'm Saif Barakat 👋
+# Saif Barakat
 
-Junior Flutter Developer and Information Systems Graduate (2026) passionate about building mobile applications with Flutter, Firebase, and REST APIs.
+Flutter developer building production apps people actually use — and running a live streetwear store on the side.
 
-## Tech Stack
+Information Systems graduate (2026).
 
-* Flutter
-* Dart
-* Firebase
-* REST APIs
-* BLoC / Cubit
-* Git & GitHub
-* SQL
+## Featured
 
-## Featured Projects
+| Project | What it does |
+| --- | --- |
+| **Fr3on Fit** — [fr3on-fit-mobile](https://github.com/s-barakat-s/fr3on-fit-mobile) | AI-powered fitness platform — my graduation project; the web app is live and working, mobile still in progress |
+| **MAAB (مَآب)** — [maab](https://github.com/s-barakat-s/maab) | Offline-first Islamic companion: a full Quran reader with a real 604-page Mushaf engine, tafsir, adhkar and khatmah tracking |
+| **MoneyManager** — [MoneyManager](https://github.com/s-barakat-s/MoneyManager) | The app I run my brand's money with, every single day |
+| **Void Go** | Management system for a shipping company — the detail-heavy one |
+| **Brandy** — [brandy](https://github.com/s-barakat-s/brandy) | Offline-first inventory and sales management — in active development |
+| **VOID** — [void-bh.myshopify.com](https://void-bh.myshopify.com) | Streetwear store on Shopify, live |
 
-### Fr3on Fit Mobile
+## Stack
 
-Flutter mobile application for the Fr3on Fit AI-powered fitness platform.
-
-### Brandy
-
-Inventory and Sales Management Application built with Flutter.
-
-### Call Center Productivity
-
-Productivity toolkit designed to automate repetitive calculations and simplify workflows.
-
-### Flutter Chat App
-
-Real-time messaging application built with Flutter and Firebase.
+Flutter · Dart · Firebase · REST APIs · BLoC / Cubit · SQL · Shopify / Liquid
 
 ## Contact
 
-* LinkedIn: [www.linkedin.com/in/s-barakat-s](http://www.linkedin.com/in/s-barakat-s)
-* Email: [1s.barakat.s@gmail.com](mailto:1s.barakat.s@gmail.com)
+- LinkedIn: [s-barakat-s](https://www.linkedin.com/in/s-barakat-s)
+- Email: 1s.barakat.s@gmail.com
